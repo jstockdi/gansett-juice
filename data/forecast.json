@@ -1,6 +1,6 @@
 {
  "schema": "gansett-juice/forecast@1",
- "generatedAt": "2026-12-17T10:02:35.738248-05:00",
+ "generatedAt": "2026-12-17T10:46:23.394702-05:00",
  "timezone": "America/New_York",
  "grid": {
   "interval": "PT1H",
@@ -12,67 +12,67 @@
    "id": "gfswave016",
    "url": "https://marine-api.open-meteo.com/v1/marine?latitude=41.36&longitude=-71.49&hourly=swell_wave_height,swell_wave_direction,swell_wave_period,wind_wave_height,wind_wave_direction,wind_wave_period&timezone=America%2FNew_York&length_unit=imperial&models=ncep_gfswave016&forecast_days=6",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:32.343906-05:00"
+   "fetchedAt": "2026-12-17T10:46:18.993718-05:00"
   },
   {
    "id": "nws-BOX-66-56",
    "url": "https://api.weather.gov/gridpoints/BOX/66,56",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:32.707037-05:00"
+   "fetchedAt": "2026-12-17T10:46:21.072283-05:00"
   },
   {
    "id": "nws-BOX-65-53",
    "url": "https://api.weather.gov/gridpoints/BOX/65,53",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:33.447160-05:00"
+   "fetchedAt": "2026-12-17T10:46:21.210844-05:00"
   },
   {
    "id": "nws-BOX-63-54",
    "url": "https://api.weather.gov/gridpoints/BOX/63,54",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:34.147713-05:00"
+   "fetchedAt": "2026-12-17T10:46:22.455186-05:00"
   },
   {
    "id": "coops-hourly",
    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=gansett-juice&begin_date=20261217&end_date=20261222&datum=MLLW&station=8455083&time_zone=lst_ldt&units=english&format=json&interval=h",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:34.374935-05:00"
+   "fetchedAt": "2026-12-17T10:46:22.703452-05:00"
   },
   {
    "id": "coops-hilo",
    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=gansett-juice&begin_date=20261217&end_date=20261222&datum=MLLW&station=8455083&time_zone=lst_ldt&units=english&format=json&interval=hilo",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:34.431952-05:00"
+   "fetchedAt": "2026-12-17T10:46:22.771414-05:00"
   },
   {
    "id": "ndbc-44097",
    "url": "https://www.ndbc.noaa.gov/data/realtime2/44097.spec",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:34.611107-05:00"
+   "fetchedAt": "2026-12-17T10:46:23.073306-05:00"
   },
   {
    "id": "warmwinds",
    "url": "https://www.warmwinds.com/surf-report",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:35.327853-05:00"
+   "fetchedAt": "2026-12-17T10:46:23.240533-05:00"
   },
   {
    "id": "ndbc-spec-44097",
    "url": "https://www.ndbc.noaa.gov/data/realtime2/44097.data_spec",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:35.389961-05:00"
+   "fetchedAt": "2026-12-17T10:46:23.272005-05:00"
   },
   {
    "id": "nhc-storms",
    "url": "https://www.nhc.noaa.gov/CurrentStorms.json",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:35.657344-05:00"
+   "fetchedAt": "2026-12-17T10:46:23.373028-05:00"
   },
   {
    "id": "nhc-outlook",
    "url": "https://www.nhc.noaa.gov/xml/TWOAT.xml",
    "status": "ok",
-   "fetchedAt": "2026-12-17T10:02:35.732945-05:00"
+   "fetchedAt": "2026-12-17T10:46:23.385593-05:00"
   }
  ],
  "times": [
@@ -198,26 +198,26 @@
   "2026-12-22T10:00:00-05:00"
  ],
  "observed": {
-  "at": "2026-12-17T09:30:00-05:00",
+  "at": "2026-12-17T10:30:00-05:00",
   "buoy": "44097",
   "swell": {
-   "h": 3.6,
-   "t": 10.0,
+   "h": 2.3,
+   "t": 11.1,
    "d": 180,
-   "e": 6.02
+   "e": 2.73
   },
   "windWave": {
-   "h": 6.2,
-   "t": 9.5,
-   "d": 180
+   "h": 5.9,
+   "t": 9.1,
+   "d": 202
   }
  },
  "spectrum": {
   "buoy": "44097",
-  "at": "2026-12-17T09:00:00-05:00",
-  "peakPeriod": 10.0,
-  "organization": 48,
-  "hsFt": 6.7,
+  "at": "2026-12-17T10:00:00-05:00",
+  "peakPeriod": 10.5,
+  "organization": 40,
+  "hsFt": 6.2,
   "bins": [
    [
     33.33,
@@ -249,91 +249,91 @@
    ],
    [
     15.38,
-    0.0
+    0.04
    ],
    [
     14.29,
-    0.055
+    0.04
    ],
    [
     13.33,
-    0.165
+    0.199
    ],
    [
     12.5,
-    0.551
+    0.478
    ],
    [
     11.76,
-    1.047
+    1.114
    ],
    [
     11.11,
-    2.369
+    2.905
    ],
    [
     10.53,
-    4.463
+    3.98
    ],
    [
     10.0,
-    5.51
+    2.746
    ],
    [
     9.52,
-    4.243
+    3.343
    ],
    [
     9.09,
-    2.865
+    3.542
    ],
    [
     8.7,
-    2.535
+    1.95
    ],
    [
     8.33,
-    1.708
+    1.433
    ],
    [
     8.0,
-    1.378
+    1.194
    ],
    [
     7.69,
-    1.818
+    1.035
    ],
    [
     7.41,
-    1.763
+    1.194
    ],
    [
     7.14,
-    0.882
+    1.234
    ],
    [
     6.9,
-    0.882
+    1.035
    ],
    [
     6.67,
-    0.827
+    0.915
    ],
    [
     6.45,
-    0.771
+    0.597
    ],
    [
     6.25,
-    0.992
+    0.716
    ],
    [
     6.06,
-    1.047
+    0.398
    ],
    [
     5.88,
-    0.661
+    0.597
    ],
    [
     5.71,
@@ -341,7 +341,7 @@
    ],
    [
     5.56,
-    0.827
+    0.597
    ],
    [
     5.41,
@@ -349,127 +349,127 @@
    ],
    [
     5.26,
-    1.047
+    0.955
    ],
    [
     5.13,
-    1.322
+    1.234
    ],
    [
     5.0,
-    1.157
+    1.194
    ],
    [
     4.88,
-    1.047
+    0.677
    ],
    [
     4.76,
-    0.827
+    0.915
    ],
    [
     4.65,
-    0.882
+    1.075
    ],
    [
     4.55,
-    0.882
+    0.955
    ],
    [
     4.44,
-    0.992
+    0.756
    ],
    [
     4.35,
-    0.551
+    0.398
    ],
    [
     4.26,
-    0.551
+    0.478
    ],
    [
     4.17,
-    0.937
+    0.398
    ],
    [
     4.08,
-    0.827
+    0.478
    ],
    [
     3.98,
-    0.22
+    0.318
    ],
    [
     3.85,
-    0.386
+    0.279
    ],
    [
     3.7,
-    0.331
+    0.318
    ],
    [
     3.57,
-    0.165
+    0.119
    ],
    [
     3.45,
-    0.22
+    0.159
    ],
    [
     3.33,
-    0.165
+    0.239
    ],
    [
     3.23,
-    0.165
+    0.239
    ],
    [
     3.12,
-    0.165
+    0.199
    ],
    [
     3.03,
-    0.11
+    0.119
    ],
    [
     2.94,
-    0.11
+    0.08
    ],
    [
     2.86,
-    0.11
+    0.119
    ],
    [
     2.78,
-    0.11
+    0.159
    ],
    [
     2.7,
-    0.055
+    0.08
    ],
    [
     2.63,
-    0.11
+    0.04
    ],
    [
     2.56,
-    0.055
+    0.08
    ],
    [
     2.5,
-    0.055
+    0.08
    ],
    [
     2.44,
-    0.055
+    0.04
    ],
    [
     2.38,
-    0.055
+    0.04
    ],
    [
     2.33,
-    0.0
+    0.04
    ],
    [
     2.27,
@@ -477,23 +477,23 @@
    ],
    [
     2.22,
-    0.0
+    0.04
    ],
    [
     2.17,
-    0.055
+    0.04
    ],
    [
     2.13,
-    0.055
+    0.0
    ],
    [
     2.08,
-    0.055
+    0.04
    ],
    [
     2.04,
-    0.0
+    0.04
    ],
    [
     2.0,
