@@ -29,7 +29,7 @@ const CAMS = [
 
 const GOOD = 55;                      // "Good" or better is the only hour that gets colour
 const RI = 'America/New_York';        // the forecast is FOR Rhode Island: always show RI time
-const IDLE_MS = 4000;                 // phone landscape: chrome fades after this
+const IDLE_MS = 5000;                 // overlays fade after this long without input
 
 /* ------------------------------------------------------------------ helpers */
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -403,16 +403,25 @@ document.addEventListener('keydown', e => {
   if (['ArrowUp', 'PageUp', 'k'].includes(e.key)) { e.preventDefault(); go(active - 1); }
 });
 
-/* phone landscape: chrome fades when idle (CSS applies .idle only there) */
-let idleT;
+/* overlays fade when idle (CSS applies .idle with a mouse, or on a phone in landscape) */
+let idleT, lastPt = null;
 const wake = () => {
   document.body.classList.remove('idle');
   clearTimeout(idleT);
   idleT = setTimeout(() => {
-    if (!document.body.classList.contains('open') && !sw.classList.contains('on')) document.body.classList.add('idle');
+    if (document.body.classList.contains('open') || sw.classList.contains('on')) return;
+    lastPt = null;
+    document.body.classList.add('idle');
   }, IDLE_MS);
 };
-['pointerdown', 'pointermove', 'keydown', 'touchstart'].forEach(ev => document.addEventListener(ev, wake, { passive: true }));
+['pointerdown', 'keydown', 'touchstart'].forEach(ev => document.addEventListener(ev, wake, { passive: true }));
+/* browsers can fire a move under a still mouse when the layout changes, as fading out does;
+   only a change of position counts, measured from the first event after going idle */
+document.addEventListener('pointermove', e => {
+  const prev = lastPt;
+  lastPt = { x: e.screenX, y: e.screenY };
+  if (prev && (prev.x !== lastPt.x || prev.y !== lastPt.y)) wake();
+}, { passive: true });
 reel.addEventListener('scroll', wake, { passive: true });
 
 /* a hidden tab shouldn't keep a stream open */

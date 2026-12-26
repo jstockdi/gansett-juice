@@ -8,7 +8,7 @@
 <!-- hls.js for the HLS (.m3u8) stream on browsers without native HLS (Chrome/Firefox) -->
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
 <!-- the app; ?v= is stamped with the file's hash by the forecast workflow so a deploy busts the Pages cache -->
-<script defer src="app.js?v=af363109"></script>
+<script defer src="app.js?v=706aba5d"></script>
 <style>
   :root {
     --ink: #ffffff; --ink-2: rgba(255,255,255,.78); --ink-3: rgba(255,255,255,.55);
@@ -180,7 +180,7 @@
     .sw .rose { max-height: min(calc(100dvh - var(--top) - var(--bottom) - 76px), 460px); }
   }
 
-  /* phone landscape: the cam is the point; chrome shrinks, then fades when idle */
+  /* phone landscape: the cam is the point; chrome shrinks */
   @media (orientation: landscape) and (max-height: 520px) {
     :root { --top: max(10px, env(safe-area-inset-top)); --bottom: max(10px, env(safe-area-inset-bottom));
       --edge-r: max(40px, env(safe-area-inset-right)); }
@@ -195,9 +195,18 @@
     .sw .slide { padding-top: calc(var(--top) + 52px); }
     .readout { margin-bottom: 12px; }
     .readout b { font-size: 26px; }
+  }
+
+  /* idle: with a mouse, or on a phone in landscape, everything but the cam fades out */
+  @media (hover: hover) and (pointer: fine), (orientation: landscape) and (max-height: 520px) {
     .head, .corner, .info, .pager, .slide::before, .slide::after { transition: opacity .4s; }
     body.idle .head, body.idle .corner, body.idle .info, body.idle .pager,
     body.idle .slide::before, body.idle .slide::after { opacity: 0; pointer-events: none; }
+  }
+  /* close the shield's hole while idle, or the iframe would swallow the mouse move that wakes the page */
+  @media (hover: hover) and (pointer: fine) {
+    body.idle, body.idle * { cursor: none; }
+    body.idle .shield.holed { clip-path: none; }
   }
 
   @media (prefers-reduced-motion: reduce) {
