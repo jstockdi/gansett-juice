@@ -1,82 +1,81 @@
 {
  "schema": "gansett-juice/forecast@1",
- "generatedAt": "2026-12-29T11:30:11.870317-05:00",
+ "generatedAt": "2026-12-29T12:11:43.740447-05:00",
  "timezone": "America/New_York",
  "grid": {
   "interval": "PT1H",
   "steps": 120,
-  "start": "2026-12-29T12:00:00-05:00"
+  "start": "2026-12-29T13:00:00-05:00"
  },
  "sources": [
   {
    "id": "gfswave016",
    "url": "https://marine-api.open-meteo.com/v1/marine?latitude=41.36&longitude=-71.49&hourly=swell_wave_height,swell_wave_direction,swell_wave_period,wind_wave_height,wind_wave_direction,wind_wave_period&timezone=America%2FNew_York&length_unit=imperial&models=ncep_gfswave016&forecast_days=6",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:05.280617-05:00"
+   "fetchedAt": "2026-12-29T12:11:40.879240-05:00"
   },
   {
    "id": "nws-BOX-66-56",
    "url": "https://api.weather.gov/gridpoints/BOX/66,56",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:05.441362-05:00"
+   "fetchedAt": "2026-12-29T12:11:41.293002-05:00"
   },
   {
    "id": "nws-BOX-65-53",
    "url": "https://api.weather.gov/gridpoints/BOX/65,53",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:06.017524-05:00"
+   "fetchedAt": "2026-12-29T12:11:41.664162-05:00"
   },
   {
    "id": "nws-BOX-63-54",
    "url": "https://api.weather.gov/gridpoints/BOX/63,54",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:07.529561-05:00"
+   "fetchedAt": "2026-12-29T12:11:42.049414-05:00"
   },
   {
    "id": "coops-hourly",
    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=gansett-juice&begin_date=20261229&end_date=20270103&datum=MLLW&station=8455083&time_zone=lst_ldt&units=english&format=json&interval=h",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:08.525973-05:00"
+   "fetchedAt": "2026-12-29T12:11:42.230948-05:00"
   },
   {
    "id": "coops-hilo",
    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=gansett-juice&begin_date=20261229&end_date=20270103&datum=MLLW&station=8455083&time_zone=lst_ldt&units=english&format=json&interval=hilo",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:10.161318-05:00"
+   "fetchedAt": "2026-12-29T12:11:42.571555-05:00"
   },
   {
    "id": "ndbc-44097",
    "url": "https://www.ndbc.noaa.gov/data/realtime2/44097.spec",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:10.479963-05:00"
+   "fetchedAt": "2026-12-29T12:11:42.843435-05:00"
   },
   {
    "id": "warmwinds",
    "url": "https://www.warmwinds.com/surf-report",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:11.044933-05:00"
+   "fetchedAt": "2026-12-29T12:11:43.220098-05:00"
   },
   {
    "id": "ndbc-spec-44097",
    "url": "https://www.ndbc.noaa.gov/data/realtime2/44097.data_spec",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:11.543684-05:00"
+   "fetchedAt": "2026-12-29T12:11:43.462335-05:00"
   },
   {
    "id": "nhc-storms",
    "url": "https://www.nhc.noaa.gov/CurrentStorms.json",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:11.722212-05:00"
+   "fetchedAt": "2026-12-29T12:11:43.649291-05:00"
   },
   {
    "id": "nhc-outlook",
    "url": "https://www.nhc.noaa.gov/xml/TWOAT.xml",
    "status": "ok",
-   "fetchedAt": "2026-12-29T11:30:11.865051-05:00"
+   "fetchedAt": "2026-12-29T12:11:43.734038-05:00"
   }
  ],
  "times": [
-  "2026-12-29T12:00:00-05:00",
   "2026-12-29T13:00:00-05:00",
   "2026-12-29T14:00:00-05:00",
   "2026-12-29T15:00:00-05:00",
@@ -195,10 +194,11 @@
   "2027-01-03T08:00:00-05:00",
   "2027-01-03T09:00:00-05:00",
   "2027-01-03T10:00:00-05:00",
-  "2027-01-03T11:00:00-05:00"
+  "2027-01-03T11:00:00-05:00",
+  "2027-01-03T12:00:00-05:00"
  ],
  "observed": {
-  "at": "2026-12-29T11:00:00-05:00",
+  "at": "2026-12-29T11:30:00-05:00",
   "buoy": "44097",
   "swell": {
    "h": 10.2,
@@ -208,8 +208,8 @@
   },
   "windWave": {
    "h": 9.5,
-   "t": 6.9,
-   "d": 225
+   "t": 9.5,
+   "d": 180
   }
  },
  "spectrum": {
@@ -217,7 +217,7 @@
   "at": "2026-12-29T11:00:00-05:00",
   "peakPeriod": 12.5,
   "organization": 52,
-  "hsFt": 13.3,
+  "hsFt": 13.5,
   "bins": [
    [
     33.33,
@@ -245,171 +245,171 @@
    ],
    [
     16.67,
-    0.358
+    0.354
    ],
    [
     15.38,
-    1.432
+    1.77
    ],
    [
     14.29,
-    4.654
+    5.664
    ],
    [
     13.33,
-    20.048
+    16.284
    ],
    [
     12.5,
-    35.8
+    35.4
    ],
    [
     11.76,
-    23.628
+    23.718
    ],
    [
     11.11,
-    13.246
+    13.098
    ],
    [
     10.53,
-    8.592
+    14.514
    ],
    [
     10.0,
-    7.518
+    10.974
    ],
    [
     9.52,
-    5.012
+    9.558
    ],
    [
     9.09,
-    6.086
+    6.372
    ],
    [
     8.7,
-    6.086
+    4.248
    ],
    [
     8.33,
-    5.37
+    6.018
    ],
    [
     8.0,
-    6.086
+    5.31
    ],
    [
     7.69,
-    6.444
+    6.726
    ],
    [
     7.41,
-    5.728
+    7.08
    ],
    [
     7.14,
-    5.37
+    5.31
    ],
    [
     6.9,
-    7.16
+    5.664
    ],
    [
     6.67,
-    6.086
+    5.664
    ],
    [
     6.45,
-    3.58
+    3.54
    ],
    [
     6.25,
-    2.506
+    3.54
    ],
    [
     6.06,
-    2.506
+    2.832
    ],
    [
     5.88,
-    2.506
+    2.124
    ],
    [
     5.71,
-    2.148
+    2.124
    ],
    [
     5.56,
-    2.148
+    1.416
    ],
    [
     5.41,
-    2.148
+    1.062
    ],
    [
     5.26,
-    1.074
+    1.77
    ],
    [
     5.13,
-    1.79
+    2.124
    ],
    [
     5.0,
-    1.074
+    1.416
    ],
    [
     4.88,
-    1.074
+    1.062
    ],
    [
     4.76,
-    1.074
+    1.062
    ],
    [
     4.65,
-    1.074
+    0.708
    ],
    [
     4.55,
-    0.716
+    0.708
    ],
    [
     4.44,
-    0.358
+    0.354
    ],
    [
     4.35,
-    0.716
+    0.354
    ],
    [
     4.26,
-    0.716
+    0.354
    ],
    [
     4.17,
-    0.716
+    0.354
    ],
    [
     4.08,
-    0.716
+    0.354
    ],
    [
     3.98,
-    0.358
+    0.354
    ],
    [
     3.85,
-    0.358
+    0.354
    ],
    [
     3.7,
-    0.358
+    0.354
    ],
    [
     3.57,
-    0.0
+    0.354
    ],
    [
     3.45,
@@ -417,11 +417,11 @@
    ],
    [
     3.33,
-    0.358
+    0.0
    ],
    [
     3.23,
-    0.358
+    0.0
    ],
    [
     3.12,
@@ -508,12 +508,6 @@
  "groundTruth": null,
  "conditions": {
   "swell": [
-   {
-    "h": 3.81,
-    "t": 11.1,
-    "d": 157,
-    "e": 7.47
-   },
    {
     "h": 3.54,
     "t": 10.9,
@@ -1227,15 +1221,15 @@
     "t": 9.8,
     "d": 125,
     "e": 0.16
+   },
+   {
+    "h": 0.59,
+    "t": 9.8,
+    "d": 125,
+    "e": 0.16
    }
   ],
   "windWave": [
-   {
-    "h": 1.84,
-    "t": 3.1,
-    "d": 272,
-    "e": 0.49
-   },
    {
     "h": 1.71,
     "t": 3.2,
@@ -1949,15 +1943,16 @@
     "t": 2.9,
     "d": 12,
     "e": 0.26
+   },
+   {
+    "h": 1.25,
+    "t": 2.9,
+    "d": 9,
+    "e": 0.21
    }
   ],
   "wind": {
    "narragansett": [
-    {
-     "spd": 16.0,
-     "dir": 260,
-     "gust": 21.0
-    },
     {
      "spd": 16.0,
      "dir": 260,
@@ -2552,14 +2547,14 @@
      "spd": 14.0,
      "dir": 0,
      "gust": 18.0
+    },
+    {
+     "spd": 14.0,
+     "dir": 0,
+     "gust": 17.0
     }
    ],
    "point-judith": [
-    {
-     "spd": 19.0,
-     "dir": 260,
-     "gust": 24.0
-    },
     {
      "spd": 19.0,
      "dir": 260,
@@ -3154,14 +3149,14 @@
      "spd": 15.0,
      "dir": 10,
      "gust": 19.0
+    },
+    {
+     "spd": 15.0,
+     "dir": 0,
+     "gust": 18.0
     }
    ],
    "matunuck": [
-    {
-     "spd": 13.0,
-     "dir": 270,
-     "gust": 21.0
-    },
     {
      "spd": 13.0,
      "dir": 270,
@@ -3756,14 +3751,15 @@
      "spd": 11.0,
      "dir": 10,
      "gust": 16.0
+    },
+    {
+     "spd": 10.0,
+     "dir": 10,
+     "gust": 15.0
     }
    ]
   },
   "tide": [
-   {
-    "ft": 2.89,
-    "stage": "falling"
-   },
    {
     "ft": 2.7,
     "stage": "falling"
@@ -4239,6 +4235,10 @@
    {
     "ft": 0.14,
     "stage": "rising"
+   },
+   {
+    "ft": 0.19,
+    "stage": "rising"
    }
   ]
  },
@@ -4350,21 +4350,6 @@
  ],
  "scores": {
   "narragansett-town-beach": [
-   {
-    "s": 66,
-    "status": "ok",
-    "limiting": "wind",
-    "hEff": 3.81,
-    "tEff": 11.1,
-    "dEff": 157,
-    "eEff": 7.48,
-    "q": {
-     "size": 1.0,
-     "wind": 0.74,
-     "period": 1.0,
-     "tide": 0.74
-    }
-   },
    {
     "s": 67,
     "status": "ok",
@@ -6149,24 +6134,24 @@
      "period": 0.95,
      "tide": 0.74
     }
+   },
+   {
+    "s": 0,
+    "status": "ok",
+    "limiting": "size",
+    "hEff": 0.59,
+    "tEff": 9.8,
+    "dEff": 125,
+    "eEff": 0.16,
+    "q": {
+     "size": 0.0,
+     "wind": 0.8,
+     "period": 0.95,
+     "tide": 0.75
+    }
    }
   ],
   "point-judith-east": [
-   {
-    "s": 49,
-    "status": "ok",
-    "limiting": "tide",
-    "hEff": 3.81,
-    "tEff": 11.1,
-    "dEff": 157,
-    "eEff": 7.48,
-    "q": {
-     "size": 0.81,
-     "wind": 0.73,
-     "period": 1.0,
-     "tide": 0.57
-    }
-   },
    {
     "s": 33,
     "status": "ok",
@@ -7951,24 +7936,24 @@
      "period": 0.96,
      "tide": 0.67
     }
-   }
-  ],
-  "point-judith-south": [
+   },
    {
     "s": 0,
     "status": "ok",
     "limiting": "size",
-    "hEff": 2.87,
-    "tEff": 11.1,
-    "dEff": 157,
-    "eEff": 4.26,
+    "hEff": 0.59,
+    "tEff": 9.8,
+    "dEff": 125,
+    "eEff": 0.16,
     "q": {
      "size": 0.0,
-     "wind": 0.0,
-     "period": 1.0,
-     "tide": 0.57
+     "wind": 0.75,
+     "period": 0.96,
+     "tide": 0.68
     }
-   },
+   }
+  ],
+  "point-judith-south": [
    {
     "s": 0,
     "status": "ok",
@@ -9753,24 +9738,24 @@
      "period": 0.96,
      "tide": 0.67
     }
-   }
-  ],
-  "k38": [
+   },
    {
     "s": 0,
     "status": "ok",
     "limiting": "size",
-    "hEff": 0.7,
-    "tEff": 11.1,
-    "dEff": 157,
-    "eEff": 0.25,
+    "hEff": 0.01,
+    "tEff": 9.8,
+    "dEff": 125,
+    "eEff": 0.0,
     "q": {
      "size": 0.0,
-     "wind": 0.0,
-     "period": 1.0,
-     "tide": 0.5
+     "wind": 0.79,
+     "period": 0.96,
+     "tide": 0.68
     }
-   },
+   }
+  ],
+  "k38": [
    {
     "s": 0,
     "status": "ok",
@@ -11555,24 +11540,24 @@
      "period": 0.96,
      "tide": 0.93
     }
+   },
+   {
+    "s": 0,
+    "status": "ok",
+    "limiting": "size",
+    "hEff": 0.0,
+    "tEff": 9.8,
+    "dEff": 125,
+    "eEff": 0.0,
+    "q": {
+     "size": 0.0,
+     "wind": 0.79,
+     "period": 0.96,
+     "tide": 0.94
+    }
    }
   ],
   "matunuck": [
-   {
-    "s": 28,
-    "status": "ok",
-    "limiting": "tide",
-    "hEff": 3.81,
-    "tEff": 11.1,
-    "dEff": 157,
-    "eEff": 7.48,
-    "q": {
-     "size": 1.0,
-     "wind": 0.39,
-     "period": 1.0,
-     "tide": 0.3
-    }
-   },
    {
     "s": 28,
     "status": "ok",
@@ -13416,6 +13401,22 @@
      "tide": 0.9
     },
     "caution": "diffraction-taper-inferred"
+   },
+   {
+    "s": 0,
+    "status": "ok",
+    "limiting": "size",
+    "hEff": 0.19,
+    "tEff": 9.8,
+    "dEff": 125,
+    "eEff": 0.02,
+    "q": {
+     "size": 0.0,
+     "wind": 0.97,
+     "period": 0.76,
+     "tide": 0.92
+    },
+    "caution": "diffraction-taper-inferred"
    }
   ]
  },
@@ -13424,7 +13425,6 @@
   true,
   true,
   true,
-  true,
   false,
   false,
   false,
@@ -13536,6 +13536,7 @@
   false,
   false,
   false,
+  true,
   true,
   true,
   true,
@@ -13571,11 +13572,11 @@
   "bestNow": [
    {
     "spot": "narragansett-town-beach",
-    "s": 66
+    "s": 67
    },
    {
     "spot": "point-judith-east",
-    "s": 49
+    "s": 33
    },
    {
     "spot": "matunuck",
@@ -13597,24 +13598,24 @@
     "at": "2026-12-29T15:00:00-05:00"
    },
    {
-    "spot": "point-judith-east",
-    "s": 49,
-    "at": "2026-12-29T12:00:00-05:00"
-   },
-   {
     "spot": "matunuck",
     "s": 35,
     "at": "2026-12-29T15:00:00-05:00"
    },
    {
+    "spot": "point-judith-east",
+    "s": 33,
+    "at": "2026-12-29T13:00:00-05:00"
+   },
+   {
     "spot": "point-judith-south",
     "s": 0,
-    "at": "2026-12-29T12:00:00-05:00"
+    "at": "2026-12-29T13:00:00-05:00"
    },
    {
     "spot": "k38",
     "s": 0,
-    "at": "2026-12-29T12:00:00-05:00"
+    "at": "2026-12-29T13:00:00-05:00"
    }
   ],
   "bestWeek": [
@@ -13624,35 +13625,35 @@
     "at": "2026-12-29T15:00:00-05:00"
    },
    {
-    "spot": "point-judith-east",
-    "s": 49,
-    "at": "2026-12-29T12:00:00-05:00"
-   },
-   {
     "spot": "matunuck",
     "s": 35,
     "at": "2026-12-29T15:00:00-05:00"
    },
    {
+    "spot": "point-judith-east",
+    "s": 33,
+    "at": "2026-12-29T13:00:00-05:00"
+   },
+   {
     "spot": "point-judith-south",
     "s": 0,
-    "at": "2026-12-29T12:00:00-05:00"
+    "at": "2026-12-29T13:00:00-05:00"
    },
    {
     "spot": "k38",
     "s": 0,
-    "at": "2026-12-29T12:00:00-05:00"
+    "at": "2026-12-29T13:00:00-05:00"
    }
   ],
   "worthItThreshold": 35,
   "nextWindow": {
    "spot": "narragansett-town-beach",
-   "s": 66,
-   "at": "2026-12-29T12:00:00-05:00"
+   "s": 67,
+   "at": "2026-12-29T13:00:00-05:00"
   },
   "rationale": [
-   "Every spot is size-limited \u2014 the biggest surf reaching any of them today is 3.81 ft.",
-   "Our \u201cworth it\u201d bar (35/100) assumes you want a wave with some push. At 3.81 ft it's a longboard day, not a nothing day \u2014 if you log, go anyway."
+   "Every spot is size-limited \u2014 the biggest surf reaching any of them today is 3.54 ft.",
+   "Our \u201cworth it\u201d bar (35/100) assumes you want a wave with some push. At 3.54 ft it's a longboard day, not a nothing day \u2014 if you log, go anyway."
   ]
  }
 }
